@@ -17,23 +17,27 @@ export default function Input({
 
 const styles = StyleSheet.create({
   container: {
-    marginBottom: 20,
+    marginBottom: 8,
+    width: "100%",
   },
+
   label: {
     color: colors.textOnCard,
-    fontSize: 14,
-    fontWeight: '600',
-    marginBottom: 8,
+    fontSize: 24,
+    fontWeight: "700",
+    marginBottom: 10,
   },
+
   input: {
     backgroundColor: colors.surfaceLight,
     borderColor: colors.inputBorder,
     borderWidth: 1,
-    borderRadius: 12,
+    borderRadius: 10,
     color: colors.text,
-    fontSize: 16,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    minHeight: 54,
+    fontSize: 15,
+    fontWeight: "600",
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    minHeight: 46,
   },
 });

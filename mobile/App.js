@@ -1,54 +1,70 @@
-import { StatusBar } from 'expo-status-bar';
-import { useState } from 'react';
-import { colors } from './constants/color';
+import { StatusBar } from "expo-status-bar";
+import { useState } from "react";
+import { colors } from "./constants/color";
+
 import {
+  ImageBackground,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
-  StyleSheet
-} from 'react-native';
+  StyleSheet,
+} from "react-native";
 
-import LoginScreen from './screens/LoginScreen';
-import CadastroScreen from './screens/CadastroScreen';
+import LoginScreen from "./screens/LoginScreen";
+import CadastroScreen from "./screens/CadastroScreen";
 
 export default function App() {
-  const [screen, setScreen] = useState('login');
+  const [screen, setScreen] = useState("login");
 
   return (
-    <KeyboardAvoidingView
-      style={styles.screen}
-      behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+    <ImageBackground
+      source={require("./assets/background.png")}
+      style={styles.background}
+      resizeMode="stretch"
     >
-      <StatusBar style="auto" />
+      <StatusBar style="dark" />
 
-      <ScrollView
-        contentContainerStyle={styles.content}
-        keyboardShouldPersistTaps="handled"
+      <KeyboardAvoidingView
+        style={styles.screen}
+        behavior={Platform.OS === "ios" ? "padding" : undefined}
       >
-        {screen === 'login' ? (
-          <LoginScreen
-            onGoToRegister={() => setScreen('cadastro')}
-          />
-        ) : (
-          <CadastroScreen
-            onGoToLogin={() => setScreen('login')}
-          />
-        )}
-      </ScrollView>
-    </KeyboardAvoidingView>
+        <ScrollView
+          style={styles.scroll}
+          contentContainerStyle={styles.content}
+          keyboardShouldPersistTaps="handled"
+        >
+          {screen === "login" ? (
+            <LoginScreen
+              onGoToRegister={() => setScreen("cadastro")}
+            />
+          ) : (
+            <CadastroScreen
+              onGoToLogin={() => setScreen("login")}
+            />
+          )}
+        </ScrollView>
+      </KeyboardAvoidingView>
+    </ImageBackground>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: {
+  background: {
     flex: 1,
     backgroundColor: colors.background,
   },
+
+  screen: {
+    flex: 1,
+  },
+
+  scroll: {
+    flex: 1,
+  },
+
   content: {
     flexGrow: 1,
-    justifyContent: 'center',
     paddingHorizontal: 24,
-    alignItems: 'center',
     paddingTop: 56,
     paddingBottom: 36,
   },

@@ -19,18 +19,16 @@ export default function LoginScreen({ onGoToRegister }) {
 
   return (
     <View
-      style={{
-        flex: 1,
-        backgroundColor: colors.background,
-        width: "100%",
-        maxWidth: 420,
-        justifyContent: "center",
-      }}
+      style={styles.screen}
     >
-      <Text style={styles.title}>Login</Text>
+      <View>
+        <Text style={styles.title}>Bem-Vindo</Text>
+        <Text style={styles.subtitle}>Acesse sua conta com e-mail e senha</Text>
+      </View>
       <View style={styles.card}>
         <Input
-          Label="E-mail"
+          Label="Email:"
+          placeholder="nome@exemplo.com"
           value={email}
           onChangeText={setEmail}
           keyboardType="email-address"
@@ -38,38 +36,73 @@ export default function LoginScreen({ onGoToRegister }) {
         ></Input>
 
         <Input
-          Label="Senha"
+          Label="Senha:"
+          placeholder="Sua senha"
           value={password}
           onChangeText={setPassword}
           secureTextEntry
         ></Input>
-
-        <Button title="Entrar" onPress={handleLogin} />
       </View>
-      <Button title="Não tem uma conta? Cadastre-se" variant="link" onPress={onGoToRegister} />
+      <View style={styles.actions}>
+        <Button title="Entrar" onPress={handleLogin} />
+        <View style={styles.footer}>
+          <Text style={styles.hint}>Não possui uma conta?</Text>
+          <Button title="Crie uma agora." variant="link" onPress={onGoToRegister} />
+        </View>
+      </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
+  screen: {
+    flex: 1,
+    width: "100%",
+    maxWidth: 420,
+    minHeight: 600,
+    alignSelf: "center",
+    justifyContent: "space-between",
+    paddingTop: 20,
+    paddingBottom: 30,
+  },
+
   title: {
     color: colors.loginTitle,
-    fontSize: 36,
-    fontWeight: "700",
-    letterSpacing: -1,
+    fontSize: 48,
+    fontWeight: "800",
     textAlign: "center",
-    marginBottom: 28,
+    marginBottom: 8,
   },
+
+  subtitle: {
+    color: colors.text,
+    fontSize: 19,
+    textAlign: "center",
+  },
+
   card: {
-    backgroundColor: colors.cardBackground,
-    borderRadius: 24,
-    padding: 24,
-    borderWidth: 1,
-    borderColor: colors.loginButtonBorder,
-    shadowColor: colors.shadow,
-    shadowOffset: { width: 0, height: 8 },
-    shadowOpacity: 0.16,
-    shadowRadius: 18,
-    elevation: 6,
+    width: "100%",
+    maxWidth: 330,
+    alignSelf: "center",
+    gap: 12,
+    marginVertical: 24,
+  },
+
+  actions: {
+    width: "100%",
+    alignItems: "center",
+    gap: 30,
+  },
+
+  footer: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    flexWrap: "wrap",
+  },
+
+  hint: {
+    color: colors.loginHint,
+    fontSize: 17,
   },
 });
