@@ -1,20 +1,22 @@
 export const colors = {
-  background: "#DCE4EF",
-  cardBackground: "#1A2B4C",
+  background: "#E8EFF7",
+  cardBackground: "#102A50",
   surfaceLight: "#FFFFFF",
 
-  text: "#1A2B4C",
-  textSecondary: "#667C98",
+  text: "#102A50",
+  textSecondary: "#536780",
   textOnCard: "#FFFFFF",
-  textSecondaryOnCard: "#CCD9EA",
+  textSecondaryOnCard: "#E2EAF5",
 
-  primary: "#FBBE05",
+  primary: "#FFBF16",
   textOnPrimary: "#13233F",
   link: "#235D8C",
 
   loginTitle: "#0A2651",
-  loginButton: "#FBBC05",
+  loginButton: "#FFBF16",
   loginButtonBorder: "#102F59",
   loginHint: "#64748B",
-  
+  inputBorder: "#CBD5E1",
+  shadow: "#0A2651",
+
 };

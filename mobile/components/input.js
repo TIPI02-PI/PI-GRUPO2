@@ -16,21 +16,24 @@ export default function Input({
 }
 
 const styles = StyleSheet.create({
-   container: {
-       marginBottom: 16
-   },
-   label: {
-       color: colors.textSecondary,
-       fontSize: 14,
-       marginBottom: 6,
-   },
-   input: {
-       backgroundColor: colors.surfaceLight,
-borderColor: colors.text,
-borderWidth: 1,
-borderRadius: 8,
-color: colors.text,
-paddingHorizontal: 12,
-minHeight: 44,
-   },
+  container: {
+    marginBottom: 20,
+  },
+  label: {
+    color: colors.textOnCard,
+    fontSize: 14,
+    fontWeight: '600',
+    marginBottom: 8,
+  },
+  input: {
+    backgroundColor: colors.surfaceLight,
+    borderColor: colors.inputBorder,
+    borderWidth: 1,
+    borderRadius: 12,
+    color: colors.text,
+    fontSize: 16,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    minHeight: 54,
+  },
 });

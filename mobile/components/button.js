@@ -1,47 +1,49 @@
-import { Pressable, Text, StyleSheet } from 'react-native';
-import { colors } from '../constants/color';
+import { colors } from "../constants/color.js";
+import { Text, StyleSheet, Pressable } from "react-native";
 
-export default function Button({ title, onPress, variant = "primary"}){
-    const isLink = variant === "link"
+export default function Button({ title, onPress, variant = "primary" }) {
+    const isLink = variant === "link";
 
     return (
         <Pressable
-        onPress={onPress}
-        accessibilityRole='button'
-        accessibilityLabel={title}
-        style={({pressed}) => [
-            isLink ? styles.link : styles.primary,
-            pressed && styles.pressed
-        ]}
+            onPress={onPress}
+            accessibilityRole="button"
+            accessibilityLabel={title}
+            style={({ pressed }) => [
+                isLink ? styles.link : styles.primary,
+                pressed && styles.pressed
+            ]}
         >
-            <Text style={isLink ? styles.linkText : styles.primaryText}>
+            <Text style={isLink ? styles.linkText : styles.buttonText}>
                 {title}
             </Text>
         </Pressable>
-        
-    )      
+    );
 }
 
 const styles = StyleSheet.create({
     primary: {
-        backgroundColor: colors.primary,
-        borderRadius: 10,
-        paddingVertical: 16,
-    alignItems: 'center',
-    marginTop: 8,
-  },
-  primaryText: {
-    color: colors.text,
-    fontSize: 17,
-    fontWeight: 'bold',
-  },
-  link: {
-    paddingVertical: 14,
-    alignItems: 'center',
-    marginTop: 8,
-  },
-  linkText: {
-    color: colors.textSecondary,
-    fontSize: 15,
-  },
-})
+        backgroundColor: "#FACC15",
+        padding: 16,
+        borderRadius: 12,
+        alignItems: "center",
+        width: "100%",
+    },
+    buttonText: {
+        color: "#000",
+        fontSize: 16,
+        fontWeight: "bold",
+    },
+    link: {
+        padding: 12,
+        alignItems: "center",
+    },
+    linkText: {
+        color: "#D4A900",
+        fontSize: 14,
+        fontWeight: "600",
+    },
+    pressed: {
+        opacity: 0.7,
+    },
+});

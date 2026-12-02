@@ -5,7 +5,7 @@ import { colors } from "../constants/color.js";
 import { View, StyleSheet, Text } from "react-native";
 import { useState } from "react";
 
-export default function LoginScreen() {
+export default function LoginScreen({ onGoToRegister }) {
    const [email, setEmail] = useState("");
    const [password, setPassword] = useState("");
 
@@ -22,7 +22,8 @@ export default function LoginScreen() {
       style={{
         flex: 1,
         backgroundColor: colors.background,
-        padding: 20,
+        width: "100%",
+        maxWidth: 420,
         justifyContent: "center",
       }}
     >
@@ -45,20 +46,30 @@ export default function LoginScreen() {
 
         <Button title="Entrar" onPress={handleLogin} />
       </View>
+      <Button title="Não tem uma conta? Cadastre-se" variant="link" onPress={onGoToRegister} />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   title: {
-    color: colors.text,
-    fontSize: 30,
-    fontWeight: "bold",
-    marginBottom: 24,
+    color: colors.loginTitle,
+    fontSize: 36,
+    fontWeight: "700",
+    letterSpacing: -1,
+    textAlign: "center",
+    marginBottom: 28,
   },
   card: {
     backgroundColor: colors.cardBackground,
-    borderRadius: 12,
-    padding: 16,
+    borderRadius: 24,
+    padding: 24,
+    borderWidth: 1,
+    borderColor: colors.loginButtonBorder,
+    shadowColor: colors.shadow,
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.16,
+    shadowRadius: 18,
+    elevation: 6,
   },
 });
