@@ -4,6 +4,7 @@ import Input from "../components/input.js";
 import { colors } from "../constants/color.js";
 import { View, StyleSheet, Text } from "react-native";
 import { useState } from "react";
+import { Image } from "react-native";
 
 export default function LoginScreen({ onGoToRegister }) {
    const [email, setEmail] = useState("");
@@ -21,6 +22,11 @@ export default function LoginScreen({ onGoToRegister }) {
     <View
       style={styles.screen}
     >
+      <Image
+  source={require("../assets/lumio.png")}
+  style={styles.logo}
+  resizeMode="contain"
+/>
       <View>
         <Text style={styles.title}>Bem-Vindo</Text>
         <Text style={styles.subtitle}>Acesse sua conta com e-mail e senha</Text>
@@ -56,15 +62,14 @@ export default function LoginScreen({ onGoToRegister }) {
 
 const styles = StyleSheet.create({
   screen: {
-    flex: 1,
-    width: "100%",
-    maxWidth: 420,
-    minHeight: 600,
-    alignSelf: "center",
-    justifyContent: "space-between",
-    paddingTop: 20,
-    paddingBottom: 30,
-  },
+  flexGrow: 1,
+  width: "100%",
+  maxWidth: 420,
+  alignSelf: "center",
+  justifyContent: "space-between",
+  paddingTop: 10,
+  paddingBottom: 20,
+},
 
   title: {
     color: colors.loginTitle,
@@ -105,4 +110,10 @@ const styles = StyleSheet.create({
     color: colors.loginHint,
     fontSize: 17,
   },
+  logo: {
+  width: 160,
+  height: 95,
+  alignSelf: "center",
+  marginBottom: 20,
+}
 });

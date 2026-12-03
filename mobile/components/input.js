@@ -7,10 +7,14 @@ export default function Input({
     return (
         <View style={styles.container}>
             <Text style={styles.label}>{Label}</Text>
-            <TextInput style={styles.input}
-            placeholderTextColor={colors.textSecondary}
-            accessibilityLabel={Label}
-            {...rest} />
+           <TextInput
+  style={styles.input}
+  placeholderTextColor={colors.textSecondary}
+  accessibilityLabel={Label}
+  editable={true}
+  showSoftInputOnFocus={true}
+  {...rest}
+/>
         </View>
     )
 }

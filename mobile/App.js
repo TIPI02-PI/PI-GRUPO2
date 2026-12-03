@@ -25,14 +25,15 @@ export default function App() {
       <StatusBar style="dark" />
 
       <KeyboardAvoidingView
-        style={styles.screen}
-        behavior={Platform.OS === "ios" ? "padding" : undefined}
-      >
+  style={styles.screen}
+  behavior={Platform.OS === "ios" ? "padding" : "height"}
+>
         <ScrollView
-          style={styles.scroll}
-          contentContainerStyle={styles.content}
-          keyboardShouldPersistTaps="handled"
-        >
+  style={styles.scroll}
+  contentContainerStyle={styles.content}
+  keyboardShouldPersistTaps="handled"
+  keyboardDismissMode="none"
+>
           {screen === "login" ? (
             <LoginScreen
               onGoToRegister={() => setScreen("cadastro")}
