@@ -17,7 +17,7 @@ Conecta responsáveis, motoristas e auxiliares em uma só plataforma.
 [![Expo](https://img.shields.io/badge/Expo-React%20Native-000020?logo=expo&logoColor=white)](mobile/)
 [![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)](docs/banco.md)
 
-[Telas](#telas) | [Funcionalidades](#funcionalidades) | [Situação](#situação) | [Como rodar](#como-rodar) | [Documentação](#documentação) | [Equipe](#equipe)
+[Telas](#telas) | [Funcionalidades](#funcionalidades) | [Situação](#situação) | [Como rodar](#como-rodar) | [Documentação](#documentação)
 
 </div>
 
@@ -63,17 +63,13 @@ flowchart LR
 
 ## Situação
 
-| Módulo | Status |
-| --- | :---: |
-| Cadastro, login e login com Google | ![](https://img.shields.io/badge/feito-22C55E?style=flat-square) |
-| Busca de vans, vínculos e contratos | ![](https://img.shields.io/badge/feito-22C55E?style=flat-square) |
-| Verificação de assinatura | ![](https://img.shields.io/badge/desligado-94A3B8?style=flat-square) |
-| Recuperação de senha | ![](https://img.shields.io/badge/em%20andamento-FBBF24?style=flat-square) |
-| Telas web | ![](https://img.shields.io/badge/em%20andamento-FBBF24?style=flat-square) |
-| App mobile | ![](https://img.shields.io/badge/iniciado-FBBF24?style=flat-square) |
-| Rotas, viagens e status do aluno | ![](https://img.shields.io/badge/planejado-94A3B8?style=flat-square) |
-| Localização em tempo real e notificações | ![](https://img.shields.io/badge/planejado-94A3B8?style=flat-square) |
-| Controle de combustível | ![](https://img.shields.io/badge/planejado-94A3B8?style=flat-square) |
+| Pronto | Em andamento | Planejado |
+| :--- | :--- | :--- |
+| Cadastro e login | Recuperação de senha | Rotas e viagens |
+| Login com Google | Telas web | Status do aluno na viagem |
+| Busca de vans | App mobile | Localização em tempo real |
+| Vínculos e contratos em PDF | | Notificações |
+| Verificação de assinatura (desligada nesta fase) | | Controle de combustível |
 
 ## Como rodar
 
@@ -129,15 +125,6 @@ npx expo start
 | [Figma](https://www.figma.com/design/YklZ8NiIhgwh6Qd1facwef/Projeto-Integrador) | Protótipo e telas ([telas no repositório](docs/figma/telas.md)) |
 | [Trello](https://trello.com/b/2Vb50RDD/lumio) | Tarefas e andamento |
 | [Atas](docs/sextas/) | Reuniões semanais |
-
-## Equipe
-
-| Nome | Frente |
-| --- | --- |
-| Igor | Design e mobile |
-| Jethomy | Autenticação e LGPD |
-| Rafael | Back-end e banco de dados |
-| William | Front-end e integração |
 
 <div align="center">
 <br>
