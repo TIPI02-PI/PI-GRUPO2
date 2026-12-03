@@ -1,9 +1,0 @@
-# Lumio Web
-
-Frontend em React + Vite. Instruções de instalação no [README principal](../../README.md).
-
-```bash
-npm install
-npm run dev      # desenvolvimento
-npm run build    # gera dist/ para a Vercel
-```
