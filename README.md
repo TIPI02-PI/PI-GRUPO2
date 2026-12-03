@@ -21,10 +21,6 @@
 </div>
 
 ---
-
-> [!NOTE]
-> **Acesso antecipado.** Esta é a versão entregue no Projeto Integrador do curso técnico em TI do Senac. O uso é gratuito e aberto, com limites de uso, e toda a infraestrutura usa serviços gratuitos. Monetização só será avaliada depois do PI.
-
 ## Telas
 
 <div align="center">
