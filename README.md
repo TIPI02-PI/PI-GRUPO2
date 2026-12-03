@@ -2,8 +2,6 @@
 
 <img src="docs/Logo/Lumio.png" alt="Lumio" width="260">
 
-### Transporte escolar seguro, organizado e acompanhado em tempo real.
-
 
 [![Trello](https://img.shields.io/badge/Trello-quadro%20Lumio-0052CC?logo=trello&logoColor=white)](https://trello.com/b/2Vb50RDD/lumio)
 [![Figma](https://img.shields.io/badge/Figma-protótipo-A259FF?logo=figma&logoColor=white)](https://www.figma.com/design/YklZ8NiIhgwh6Qd1facwef/Projeto-Integrador)
