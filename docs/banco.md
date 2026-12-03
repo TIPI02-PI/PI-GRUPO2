@@ -2,7 +2,7 @@
 
 MySQL 8. O esquema completo está em [`back-end/db.sql`](../back-end/db.sql).
 
-> `db.sql` começa com `DROP DATABASE IF EXISTS Lumio`. Use só em instalação nova. Para bancos existentes, rode as migrações em `back-end/migrations/` em ordem.
+> `db.sql` começa com `DROP DATABASE IF EXISTS Lumio`. Use só em instalação nova. Para bancos existentes, rode as [migrações](migracoes.md) em ordem.
 
 ## Tabelas
 
