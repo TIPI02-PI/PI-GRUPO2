@@ -16,6 +16,40 @@
 
 ---
 
+## Início rápido — como iniciar o projeto mobile
+
+Abra o terminal do VS Code na **raiz do repositório PI-GRUPO2** e execute os comandos abaixo, um de cada vez:
+
+```bash
+cd mobile
+npm install
+npx expo start
+```
+
+Se o terminal já estiver dentro da pasta `mobile`, não execute `cd mobile` novamente.
+
+Com o servidor Expo iniciado:
+
+- **Android Studio:** abra o Device Manager, inicie o emulador e pressione `a` no terminal do Expo.
+- **Celular Android:** abra o Expo Go compatível com o SDK do projeto e escaneie o QR Code. O celular e o computador devem estar na mesma rede.
+- **iOS:** pressione `i` para abrir o simulador em um Mac com Xcode configurado.
+
+Também é possível iniciar diretamente no Android com `npm run android`, após instalar as dependências e configurar o dispositivo.
+
+Para reiniciar limpando o cache:
+
+```bash
+npx expo start --clear
+```
+
+Para encerrar o servidor, pressione `Ctrl + C` no terminal.
+
+Nesta etapa, não é necessário iniciar o back-end nem configurar o MySQL: as telas mobile utilizam validação local.
+
+Para clonar o repositório do zero e conferir os pré-requisitos, veja [Como executar](#como-executar).
+
+---
+
 ## Sobre o projeto
 
 O Lumio é um Projeto Integrador do curso Técnico em Informática para Internet do Senac, voltado à organização e ao acompanhamento do transporte escolar. A proposta é conectar responsáveis, motoristas, auxiliares e administradores, facilitando a gestão das viagens e a comunicação entre os envolvidos.
@@ -78,8 +112,10 @@ O comando utiliza o `package-lock.json` existente. Para atualizar as dependênci
 ### 3. Inicie o Expo
 
 ```bash
-npm start
+npx expo start
 ```
+
+O comando `npm start` é equivalente, pois o script `start` executa `expo start`.
 
 - **Celular Android:** escaneie o QR Code com o Expo Go. Mantenha o computador e o celular na mesma rede.
 - **Emulador Android:** inicie um dispositivo virtual no Android Studio e pressione `a` no terminal do Expo.
